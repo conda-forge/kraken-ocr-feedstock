@@ -1,5 +1,5 @@
 {% set name = "kraken" %}
-{% set version = "7.2" %}
+{% set version = "7.3" %}
 
 package:
   name: "kraken-ocr"
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 8ce6273ef7b245f8ae50960adde2d687f682f12dc55f67479357db04326ff1ae
+  sha256: 7782c9842c17f1fc1e83e8cb086ade56cfbae173186959d8fbef8c3e9e41cea0
 
 build:
   # coremltools is unavailable on win-64 but required by kraken;
